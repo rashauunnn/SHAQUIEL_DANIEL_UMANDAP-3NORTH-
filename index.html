@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shaquiel Daniel | IT Portfolio</title>
+    <style>
+        /* Modern Dark Minimalist Palette */
+        :root {
+            --bg-color: #0a0a0a;       /* Deep Black */
+            --card-bg: #141414;        /* Dark Grey */
+            --accent-color: #10b981;   /* Emerald Green */
+            --text-main: #ffffff;      /* White */
+            --text-dim: #a3a3a3;       /* Muted Grey */
+            --border: #262626;         /* Subtle Border */
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+        }
+
+        .container {
+            max-width: 800px;
+            width: 90%;
+            margin: 60px 0;
+        }
+
+        /* Profile Section */
+        header {
+            text-align: left;
+            margin-bottom: 50px;
+            border-bottom: 1px solid var(--border);
+            padding-bottom: 30px;
+        }
+
+        h1 {
+            font-size: 2.2rem;
+            margin: 0;
+            letter-spacing: -1px;
+        }
+
+        .subtitle {
+            color: var(--accent-color);
+            text-transform: uppercase;
+            font-size: 0.85rem;
+            letter-spacing: 2px;
+            font-weight: 700;
+        }
+
+        /* Layout Sections */
+        section {
+            margin-bottom: 45px;
+        }
+
+        h2 {
+            font-size: 1.2rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--text-main);
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+        }
+
+        h2::after {
+            content: "";
+            flex: 1;
+            height: 1px;
+            background: var(--border);
+            margin-left: 20px;
+        }
+
+        p {
+            color: var(--text-dim);
+            font-size: 1rem;
+        }
+
+        /* Skills Chips */
+        .skill-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .skill-badge {
+            border: 1px solid var(--accent-color);
+            color: var(--accent-color);
+            padding: 5px 15px;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            font-weight: 500;
+            transition: all 0.3s;
+        }
+
+        .skill-badge:hover {
+            background: var(--accent-color);
+            color: var(--bg-color);
+        }
+
+        /* Project Cards */
+        .project-list {
+            display: grid;
+            gap: 20px;
+        }
+
+        .project-card {
+            background: var(--card-bg);
+            padding: 20px;
+            border-radius: 8px;
+            border: 1px solid var(--border);
+            transition: border-color 0.3s;
+        }
+
+        .project-card:hover {
+            border-color: var(--accent-color);
+        }
+
+        .project-card h3 {
+            margin: 0 0 10px 0;
+            font-size: 1.1rem;
+            color: var(--text-main);
+        }
+
+        /* Contact Section */
+        .contact-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .contact-item a {
+            color: var(--accent-color);
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .contact-item a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            margin-top: 80px;
+            text-align: center;
+            font-size: 0.75rem;
+            color: var(--text-dim);
+            padding-bottom: 40px;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <div class="subtitle">IT Portfolio 2026</div>
+            <h1>Shaquiel Daniel G. Umandap</h1>
+            <p style="margin: 5px 0;">Bachelor of Science in Information Technology | 3rd Year</p>
+        </header>
+
+        <section id="about">
+            <h2>Career Objective</h2>
+            <p>Dedicated IT student aiming to become a versatile professional. Skilled in technical troubleshooting, photography, and database administration, with a passion for exploring all facets of the technology landscape.</p>
+        </section>
+
+        <section id="skills">
+            <h2>Core Competencies</h2>
+            <div class="skill-container">
+                <span class="skill-badge">HTML5</span>
+                <span class="skill-badge">CSS3</span>
+                <span class="skill-badge">JavaScript</span>
+                <span class="skill-badge">Troubleshooting</span>
+                <span class="skill-badge">Photography</span>
+                <span class="skill-badge">Leadership</span>
+                <span class="skill-badge">Technical Support</span>
+            </div>
+        </section>
+
+        <section id="projects">
+            <h2>Key Projects</h2>
+            <div class="project-list">
+                <div class="project-card">
+                    <h3>Lab Attendance & Resource Tracker</h3>
+                    <p>Developed a system to streamline laboratory management and equipment tracking.</p>
+                </div>
+                <div class="project-card">
+                    <h3>Office Evaluation System</h3>
+                    <p>An upcoming project focused on optimizing workplace feedback and data collection.</p>
+                </div>
+                <div class="project-card">
+                    <h3>Driving Course App</h3>
+                    <p>Current development project targeting a digital solution for driving education.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Get In Touch</h2>
+            <div class="contact-grid">
+                <div class="contact-item">Email: <a href="mailto:shaquieldaniel21@gmail.com">shaquieldaniel21@gmail.com</a></div>
+                <div class="contact-item">Facebook: <a href="https://www.facebook.com/eeigoorf" target="_blank">Shaquiel Daniel</a></div>
+                <div class="contact-item">GitHub: <a href="https://github.com/rashauunnn" target="_blank">github.com/rashauunnn</a></div>
+            </div>
+        </section>
+
+        <footer>
+            &copy; 2026 Shaquiel Daniel Umandap. Developed for Web Systems Activity.
+        </footer>
+    </div>
+
+</body>
+</html>
